@@ -280,4 +280,4 @@ O objetivo foi praticar **testes exploratórios** e a escrita de **relatórios d
 
 ---
 
-👩‍💻 **Laís Fernanda** · QA em formação pela EBAC
+👩‍💻 **Laís Fernanda** · QA em formação
